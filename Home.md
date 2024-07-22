@@ -7,21 +7,27 @@ Key Features and User Capabilities
 Stock Research:
 
 Detailed Stock Information: Users can access in-depth details about various stocks.
+
 Historical Data: The platform provides historical price data, allowing users to analyze the performance of stocks over time and calculate percentage gains or losses.
+
 Real-Time Data: Integration with the TradingView widget ensures that users receive up-to-date information and real-time stock charts for precise market analysis.
+
 Stock News: A dedicated section for stock news keeps users informed about the latest market trends, company announcements, and other relevant financial news.
 
 
 Portfolio Management:
 
 Create and Manage Portfolios: Users can create multiple portfolios to organize and manage their investments efficiently. Each portfolio can track the performance of individual stocks and overall portfolio value.
+
 Add and Update Stocks: The platform allows users to add stocks to their portfolios with details like quantity and purchase price. Users can also update stock information to reflect changes in their investment strategy.
+
 Performance Metrics: TradeWise calculates key performance metrics such as current portfolio value, purchase value, profit/loss, and percentage gain/loss, providing users with a clear view of their investment performance.
 
 
 Watchlist Management:
 
 Create and Manage Watchlists: Users can create and manage watchlists to monitor stocks they are interested in. This feature helps users keep an eye on potential investment opportunities.
+
 Add Stocks to Watchlists: Users can easily add stocks to their watchlists, enabling quick access to real-time data and performance analysis for those stocks.
 
 
