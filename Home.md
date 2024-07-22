@@ -1,4 +1,4 @@
-Welcome to the TradeWise_AlgoBuilder
+Welcome to the TradeWise_AlgoBuilder Wiki.
 
 TradeWise is an innovative financial technology platform designed to empower users with comprehensive tools for stock research, portfolio management, and investment analysis. The website offers a wide range of features that cater to both novice investors and seasoned traders, providing them with the necessary resources to make informed financial decisions.
 
